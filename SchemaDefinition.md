@@ -29,8 +29,10 @@ The excerpt below shows a topic definition:
 @Topic
 public interface CompositeTopic
 {
-    void sendData(final long id, final OrderDetails orderDetails,
-                  final ExecutionReport executionReport, final CharSequence venueResponse,
+    void sendData(final long id, 
+                  final OrderDetails orderDetails,
+                  final ExecutionReport executionReport, 
+                  final CharSequence venueResponse,
                   final long timestamp);
 }
 ```
